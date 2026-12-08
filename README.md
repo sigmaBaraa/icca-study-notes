@@ -4,11 +4,9 @@
 
 This reference brings together the main concepts covered in INE's ICCA training course. It is intended as a revision guide for the certification exam.
 
-Original study material: [@!abdu11ah](https://iabdullah.vercel.app/profile) (reported exam score: 90%).
+Original study material: (reported exam score: 90%).
 
 - [ICCA certification information](https://ine.com/learning/certifications/internal/icca-ine-certified-cloud-associate)
-- [ICCA exam experience and review](https://iabdullah.vercel.app/posts/ICCA-Exam-Review)
-
 ## 1. Introduction to Cloud Computing
 
 ### Cloud architecture and delivery models
