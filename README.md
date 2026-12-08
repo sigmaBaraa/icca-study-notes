@@ -1,6 +1,4 @@
-<p align="center">
-<img width="60%" src="./certificate.PNG">
-</p>
+
 
 # ICCA Certification — Cloud Computing Study Guide
 
